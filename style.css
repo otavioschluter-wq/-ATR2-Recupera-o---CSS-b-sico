@@ -1,0 +1,99 @@
+/* Reinicia configurações padrão de margem e espaçamento dos navegadores */
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configura o visual principal da página, incluindo fonte, cores e espaçamento */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #11151d;
+    padding: 24px;
+}
+
+/* Alinha o conteúdo do cabeçalho ao centro */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Ajusta o tamanho do título principal */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Aplica uma cor de destaque ao nome da profissão */
+.profissao {
+    font-size: 1.4rem;
+    color: #a929e4;
+    margin-bottom: 10px;
+}
+
+/* Exibe um texto complementar abaixo da profissão */
+.frase {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/*
+Margin adiciona espaço externo ao elemento.
+Padding adiciona espaço interno ao elemento.
+*/
+
+/* Define a aparência dos blocos de habilidades */
+.cartao-habilidade {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dcdddf;
+    margin-bottom: 15px;
+}
+
+/*
+Usa Flexbox para posicionar os cartões de habilidades.
+display:flex coloca os elementos em sequência horizontal.
+flex-wrap permite que eles passem para outra linha quando necessário.
+gap define o espaço entre os elementos.
+justify-content posiciona os cartões no centro.
+*/
+.cartoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+
+
+/* Garante o alinhamento vertical uniforme dos itens */
+.lista-contato {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Aplica ajustes para dispositivos com largura máxima de 600px */
+@media (max-width: 600px) {
+
+}
+
+/* Diminui o espaçamento interno da página em telas pequenas */
+body {
+    padding: 12px;
+}
+
+/* Faz cada cartão utilizar toda a largura disponível */
+.cartao-habilidade {
+    width: 50%;
+}
+
+/* Organiza os contatos verticalmente e os alinha à esquerda */
+.lista-contato {
+    flex-direction: column;
+    align-items: flex-start;
+}
